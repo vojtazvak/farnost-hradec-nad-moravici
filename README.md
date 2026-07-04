@@ -1,0 +1,1 @@
+# farnost-hradec-nad-moravici
